@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Cart · Noor Foods</title>
+    <link rel="stylesheet" href="styles.css">
+    <script src="common.js" defer></script>
+    <script src="cart.js" defer></script>
+    <script src="cart-view.js" defer></script>
+</head>
+
+<body>
+    <header>
+        <h1>Noor Foods</h1>
+        <p>Fresh groceries, delivered.</p>
+    </header>
+
+    <nav>
+        <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="categories.html">Categories</a></li>
+            <li><a href="products.html">Products</a></li>
+            <li><a href="orders.html">Orders</a></li>
+            <li><a href="cart.html" class="active" aria-current="page">Cart <span data-cart-count hidden></span></a>
+            </li>
+        </ul>
+    </nav>
+
+    <main>
+        <div class="page-bar">
+            <h2>Your cart</h2>
+            <a href="products.html">Continue shopping</a>
+        </div>
+
+        <p id="cart-message" class="message" role="status"></p>
+        <ul id="cart-list" class="cart-list"></ul>
+
+        <div id="cart-summary" class="cart-summary" hidden>
+            <button id="clear-cart" type="button" class="danger">Clear cart</button>
+            <p class="cart-total">Total: <span id="cart-total"></span></p>
+        </div>
+
+        <form id="checkout-form" class="add-form" hidden>
+            <h3>Place your order</h3>
+            <div class="field">
+                <label for="checkout-customer">Customer</label>
+                <select id="checkout-customer" required>
+                    <option value="">Loading customers...</option>
+                </select>
+            </div>
+            <div class="field">
+                <label for="checkout-fee">Delivery fee (Rs)</label>
+                <input id="checkout-fee" type="number" min="0" step="0.01" value="0">
+            </div>
+            <p id="checkout-message" class="dialog-message" role="alert"></p>
+            <p class="cart-total">Order total: <span id="checkout-total"></span></p>
+            <button id="checkout-button" type="submit" class="primary-btn">Place order</button>
+        </form>
+
+        <div id="order-result" class="message notice" hidden role="status"></div>
+    </main>
+
+    <footer>
+        <p>Noor Foods · Groceries delivered to your door</p>
+    </footer>
+</body>
+
+</html>

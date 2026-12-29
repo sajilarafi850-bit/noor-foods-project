@@ -1,0 +1,122 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Noor Foods</title>
+  <link rel="stylesheet" href="bg.css">
+  <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4.1.11"></script>
+  <style type="text/tailwindcss">
+    @theme {
+        --color-accent: #34d399;
+        --color-ink: #f5f3f0;
+        --color-panel: rgb(32 34 38 / 0.93);
+        --color-card: rgb(120 126 136 / 0.34);
+        --color-card-hover: rgb(140 147 158 / 0.44);
+        --font-sans: system-ui, -apple-system, "Segoe UI", sans-serif;
+      }
+    </style>
+  <script src="cart.js" defer></script>
+</head>
+
+<body class="font-sans text-ink">
+  <main
+    class="mx-auto my-6 w-[min(1180px,94vw)] overflow-hidden rounded-[32px] border border-white/15 bg-panel shadow-[0_24px_60px_rgba(0,0,0,0.35)] backdrop-blur-md">
+    <div class="grid lg:grid-cols-[1.05fr_0.95fr]">
+
+      <!-- Left: heading, menu and text -->
+      <section class="flex flex-col justify-center gap-7 p-8 sm:p-12">
+        <header>
+          <h1 class="text-6xl font-bold tracking-tight sm:text-7xl">Noor Foods</h1>
+          <p class="mt-2 text-lg text-white/80">Fresh groceries, delivered.</p>
+        </header>
+
+        <nav aria-label="Main menu">
+          <ul
+            class="inline-flex flex-wrap gap-1 rounded-full border border-white/15 bg-white/10 p-1.5 backdrop-blur-xl">
+            <li><a href="index.html" aria-current="page"
+                class="block rounded-full bg-white/20 px-5 py-2.5 font-semibold text-white">Home</a></li>
+            <li><a href="categories.html"
+                class="block rounded-full px-5 py-2.5 font-semibold text-white/80 hover:bg-white/10 hover:text-white">Categories</a>
+            </li>
+            <li><a href="products.html"
+                class="block rounded-full px-5 py-2.5 font-semibold text-white/80 hover:bg-white/10 hover:text-white">Products</a>
+            </li>
+            <li><a href="orders.html"
+                class="block rounded-full px-5 py-2.5 font-semibold text-white/80 hover:bg-white/10 hover:text-white">Orders</a>
+            </li>
+            <li>
+              <a href="cart.html"
+                class="block rounded-full px-5 py-2.5 font-semibold text-white/80 hover:bg-white/10 hover:text-white">
+                Cart
+                <span data-cart-count hidden
+                  class="ml-1 inline-block min-w-[22px] rounded-full bg-accent px-1.5 text-center text-[13px] leading-[22px] font-bold text-[#04140c]"></span>
+              </a>
+            </li>
+          </ul>
+        </nav>
+
+        <div class="space-y-3">
+          <h2 class="text-3xl font-bold tracking-tight">Welcome to Noor Foods</h2>
+          <p class="max-w-xl text-lg text-white/85">
+            Your everyday groceries, from rice and flour to fresh produce and
+            pantry staples, brought straight to your door.
+          </p>
+          <p class="max-w-xl text-lg text-white/85">
+            Browse our categories, look through the products to see prices and
+            stock, or place an order and follow it until it is delivered.
+          </p>
+        </div>
+
+        <ul class="grid gap-3 sm:grid-cols-3">
+          <li>
+            <a href="categories.html"
+              class="block h-full rounded-2xl border border-white/20 bg-card p-4 transition hover:-translate-y-0.5 hover:bg-card-hover">
+              <h3 class="text-lg font-bold">Categories</h3>
+              <p class="mt-1 text-sm text-white/85">Browse by type of food.</p>
+            </a>
+          </li>
+          <li>
+            <a href="products.html"
+              class="block h-full rounded-2xl border border-white/20 bg-card p-4 transition hover:-translate-y-0.5 hover:bg-card-hover">
+              <h3 class="text-lg font-bold">Products</h3>
+              <p class="mt-1 text-sm text-white/85">See everything we sell.</p>
+            </a>
+          </li>
+          <li>
+            <a href="orders.html"
+              class="block h-full rounded-2xl border border-white/20 bg-card p-4 transition hover:-translate-y-0.5 hover:bg-card-hover">
+              <h3 class="text-lg font-bold">Orders</h3>
+              <p class="mt-1 text-sm text-white/85">See recent orders.</p>
+            </a>
+          </li>
+        </ul>
+      </section>
+
+      <!-- Right: tilted pictures. Put your own pictures in the images folder
+             with these names: home1.jpg, home2.jpg, home3.jpg -->
+      <section class="relative min-h-[380px] lg:min-h-[640px]" aria-hidden="true">
+        <figure
+          class="absolute top-[8%] right-[6%] z-20 m-0 aspect-[4/3] w-[66%] rotate-[4deg] overflow-hidden rounded-3xl border border-white/20 bg-gradient-to-br from-zinc-500 to-zinc-800 shadow-2xl shadow-black/50">
+          <img src="images/home1.jpg" alt="" onerror="this.remove()" class="block size-full object-cover">
+        </figure>
+        <figure
+          class="absolute bottom-[8%] left-[4%] z-30 m-0 aspect-[4/3] w-[52%] -rotate-6 overflow-hidden rounded-3xl border border-white/20 bg-gradient-to-br from-zinc-500 to-zinc-800 shadow-2xl shadow-black/50">
+          <img src="images/home2.jpg" alt="" onerror="this.remove()" class="block size-full object-cover">
+        </figure>
+        <figure
+          class="absolute right-[3%] bottom-[10%] z-10 m-0 aspect-[4/3] w-[44%] rotate-[7deg] overflow-hidden rounded-3xl border border-white/20 bg-gradient-to-br from-zinc-500 to-zinc-800 shadow-2xl shadow-black/50">
+          <img src="images/home3.jpg" alt="" onerror="this.remove()" class="block size-full object-cover">
+        </figure>
+      </section>
+
+    </div>
+  </main>
+
+  <footer class="pb-6 text-center text-sm text-white/70">
+    <p>Noor Foods · Groceries delivered to your door</p>
+  </footer>
+</body>
+
+</html>
